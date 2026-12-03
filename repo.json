@@ -1,0 +1,24 @@
+﻿[
+  {
+    "Author": "yami",
+    "Name": "G17 Announcer",
+    "InternalName": "G17Announcer",
+    "AssemblyVersion": "1.0.1.0",
+    "Description": "加加财富天坑左右门播报：直接读游戏的收包数据，选门瞬间报「开门」或「失败」，比聊天栏提示早约 6 秒。支持系统 SAPI 与肥肥咖啡 TTS Pro 两种音源。",
+    "Punchline": "加加财富天坑 · 开门播报",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/yamiww/ffgrww",
+    "Tags": [
+      "treasure",
+      "g17",
+      "tts"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.1/G17Announcer.zip",
+    "DownloadLinkUpdate": "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.1/G17Announcer.zip",
+    "DownloadLinkTesting": "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.1/G17Announcer.zip",
+    "LastUpdate": 0
+  }
+]
