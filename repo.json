@@ -3,7 +3,7 @@
         "Author":  "yami",
         "Name":  "G17 Announcer",
         "InternalName":  "G17Announcer",
-        "AssemblyVersion":  "1.0.2.0",
+        "AssemblyVersion":  "1.0.2.1",
         "Description":  "直接挂在游戏的收包函数上，读到左右门的判定包就立刻播报「开门」或「失败」，比聊天栏那句提示早约 6 秒。支持：水城宝物库（G8）、运河宝物库 / 运河宝物库深层（G10）、梦羽宝境（G12）、惊奇百宝城（G14）、加加财富天坑（G17）。支持系统 SAPI 与肥肥咖啡 TTS Pro 两种音源，可分别开关语音、屏幕提示和聊天栏日志。",
         "Punchline":  "挖宝选门播报",
         "ApplicableVersion":  "any",
@@ -16,9 +16,9 @@
         "DalamudApiLevel":  15,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.0/G17Announcer.zip",
-        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.0/G17Announcer.zip",
-        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.0/G17Announcer.zip",
-        "LastUpdate":  1796755550
+        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
+        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
+        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
+        "LastUpdate":  1796801530
     }
 ]
