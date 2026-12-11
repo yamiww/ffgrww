@@ -20,5 +20,27 @@
         "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
         "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
         "LastUpdate":  1796801530
+    },
+    {
+        "Author":  "yami",
+        "Name":  "Treasure Door Advisor",
+        "InternalName":  "TreasureDoorAdvisor",
+        "AssemblyVersion":  "1.0.0.0",
+        "Description":  "进本后自动读取本层出现的怪物名字，匹配玄学规则给出推荐门（左/右，支持事件系数与时钟反转）；运河宝物库深层（三门）按「顺序规律 + 组合统计」推荐，每层选完门点一下实际开的门即可。规则来自「挖宝选门工具」，可在 rules.json 里改。",
+        "Punchline":  "读怪名 · 推荐选门",
+        "ApplicableVersion":  "any",
+        "RepoUrl":  "https://github.com/yamiww/ffgrww",
+        "Tags":  [
+                     "treasure",
+                     "door",
+                     "advisor"
+                 ],
+        "DalamudApiLevel":  15,
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
+        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
+        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
+        "LastUpdate":  1796976488
     }
 ]
