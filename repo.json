@@ -3,8 +3,8 @@
         "Author":  "yami",
         "Name":  "G17 Announcer",
         "InternalName":  "G17Announcer",
-        "AssemblyVersion":  "1.0.2.1",
-        "Description":  "直接挂在游戏的收包函数上，读到左右门的判定包就立刻播报「开门」或「失败」，比聊天栏那句提示早约 6 秒。支持：水城宝物库（G8）、运河宝物库 / 运河宝物库深层（G10）、梦羽宝境（G12）、惊奇百宝城（G14）、加加财富天坑（G17）。支持系统 SAPI 与肥肥咖啡 TTS Pro 两种音源，可分别开关语音、屏幕提示和聊天栏日志。",
+        "AssemblyVersion":  "1.0.3.2",
+        "Description":  "直接挂在游戏的收包函数上，读到左右门 / 转盘的判定包就立刻播报结果，比聊天栏那句提示早约 6 秒。支持：水城宝物库（G8）、运河宝物库 / 运河宝物库深层（G10）、梦羽宝境（G12）、惊奇百宝城（G14）、加加财富天坑（G17）；转盘：乌兹奈藏宝运河神殿（G10）、梦羽宝殿（G12）、厄尔庇斯育体宝殿（G15）。支持系统 SAPI 与肥肥咖啡 TTS Pro 两种音源，可分别开关语音、屏幕提示和聊天栏日志。",
         "Punchline":  "挖宝选门播报",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/yamiww/ffgrww",
@@ -16,16 +16,16 @@
         "DalamudApiLevel":  15,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
-        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
-        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.2.1/G17Announcer.zip",
-        "LastUpdate":  1796801530
+        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.3.2/G17Announcer.zip",
+        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.3.2/G17Announcer.zip",
+        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/G17Announcer-v1.0.3.2/G17Announcer.zip",
+        "LastUpdate":  1797348328
     },
     {
         "Author":  "yami",
         "Name":  "Treasure Door Advisor",
         "InternalName":  "TreasureDoorAdvisor",
-        "AssemblyVersion":  "1.0.0.0",
+        "AssemblyVersion":  "1.0.0.5",
         "Description":  "进本后自动读取本层出现的怪物名字，匹配玄学规则给出推荐门（左/右，支持事件系数与时钟反转）；运河宝物库深层（三门）按「顺序规律 + 组合统计」推荐，每层选完门点一下实际开的门即可。规则来自「挖宝选门工具」，可在 rules.json 里改。",
         "Punchline":  "读怪名 · 推荐选门",
         "ApplicableVersion":  "any",
@@ -38,9 +38,9 @@
         "DalamudApiLevel":  15,
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
-        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
-        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.0/TreasureDoorAdvisor.zip",
-        "LastUpdate":  1796976488
+        "DownloadLinkInstall":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.5/TreasureDoorAdvisor.zip",
+        "DownloadLinkUpdate":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.5/TreasureDoorAdvisor.zip",
+        "DownloadLinkTesting":  "https://github.com/yamiww/ffgrww/releases/download/TreasureDoorAdvisor-v1.0.0.5/TreasureDoorAdvisor.zip",
+        "LastUpdate":  1797351339
     }
 ]
